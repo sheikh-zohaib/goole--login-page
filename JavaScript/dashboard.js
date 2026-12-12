@@ -1,4 +1,3 @@
-
 import { auth } from "./firebase.js";
 import { onAuthStateChanged, signOut, deleteUser } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 
