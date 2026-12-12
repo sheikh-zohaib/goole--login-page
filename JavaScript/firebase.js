@@ -1,13 +1,16 @@
+
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
 import { getAuth, GoogleAuthProvider } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "APNA_API_KEY_YAHAN_DALO",
-  authDomain: "APNA_PROJECT_ID.firebaseapp.com",
-  projectId: "APNA_PROJECT_ID",
-  storageBucket: "APNA_PROJECT_ID.appspot.com",
-  messagingSenderId: "APNA_SENDER_ID",
-  appId: "APNA_APP_ID"
+  apiKey: "AIzaSyC1OO3mq1Ev0ns0oS-rQ0XPUqDQDzU1Lk4",
+  authDomain: "data-base-5db50.firebaseapp.com",
+  projectId: "data-base-5db50",
+  storageBucket: "data-base-5db50.firebasestorage.app",
+  messagingSenderId: "943643704670",
+  appId: "1:943643704670:web:8091edbffaf38ef6be23cf",
+  measurementId: "G-VQWRE2ZDKY"
 };
 
 const app = initializeApp(firebaseConfig);
