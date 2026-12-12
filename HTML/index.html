@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <style>
+    body { font-family: Arial; background: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+    .box { background: white; padding: 30px; border-radius: 10px; width: 300px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    h2 { text-align: center; }
+    input { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+    button { width: 100%; padding: 10px; margin: 8px 0; border: none; border-radius: 5px; background: #1877f2; color: white; font-size: 16px; cursor: pointer; }
+    #googleBtn { background: #db4437; }
+    a { display: block; text-align: center; margin-top: 10px; color: #1877f2; text-decoration: none; }
+    #error { color: red; text-align: center; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Login</h2>
+    <p id="error"></p>
+    <input type="email" id="email" placeholder="Email likho">
+    <input type="password" id="password" placeholder="Password likho">
+    <button id="loginBtn">Login</button>
+    <button id="googleBtn">Login by Google</button>
+    <a href="register.html">New ho? Register karo</a>
+  </div>
+  <script type="module" src="../JavaScript/login.js"></script>
+</body>
+</html>
