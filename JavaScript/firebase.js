@@ -2,7 +2,7 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
 import { getAuth, GoogleAuthProvider } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+// For Firebase
 const firebaseConfig = {
   apiKey: "AIzaSyC1OO3mq1Ev0ns0oS-rQ0XPUqDQDzU1Lk4",
   authDomain: "data-base-5db50.firebaseapp.com",
